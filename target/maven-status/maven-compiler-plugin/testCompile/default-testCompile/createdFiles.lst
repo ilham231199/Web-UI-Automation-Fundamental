@@ -1,2 +1,2 @@
-saucedemo\LoginTest.class
-saucedemo\SortProductTest.class
+com\example\saucedemo\LoginAndSortTest.class
+com\example\saucedemo\BaseTest.class
